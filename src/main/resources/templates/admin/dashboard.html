@@ -1,0 +1,28 @@
+<html lang="en" xmlns:th="http://www.thymeleaf.org"
+      th:replace="admin/layout :: layout(~{::div#content})">
+
+<head>
+    <head th:replace="admin/layout :: head(~{::title}, ~{::link}, ~{::script.head})">
+        <title>Dashboard - Mazer Admin Dashboard</title>
+
+        <link class="extra" rel="stylesheet" th:href="@{/assets/css/custom-style.css}" />
+        <script class="head" th:src="@{/assets/js/extra-head-script.js}"></script>
+    </head>
+
+<body>
+<div id="content">
+    <div class="page-heading">
+        <h3>Profile Statistics</h3>
+    </div>
+    <div class="page-content">
+        <section class="row">
+        </section>
+    </div>
+</div>
+
+<th:block th:fragment="extraJsBody">
+    <script th:src="@{/assets/vendors/apexcharts/apexcharts.js}"></script>
+    <script th:src="@{/assets/js/pages/dashboard.js}"></script>
+</th:block>
+</body>
+</html>

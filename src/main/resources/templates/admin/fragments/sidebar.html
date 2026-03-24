@@ -1,0 +1,95 @@
+<div class="sidebar-wrapper active" th:fragment="sidebar">
+    <div class="sidebar-header">
+        <div class="d-flex justify-content-between">
+            <div class="logo">
+                <a th:href="@{/admin/dashboard}">
+                    <img th:src="@{/assets/images/logo/logo.png}" alt="Logo" srcset="">
+                </a>
+            </div>
+            <div class="toggler">
+                <a href="#" class="sidebar-hide d-xl-none d-block"><i class="bi bi-x bi-middle"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="sidebar-menu">
+        <ul class="menu">
+            <li class="sidebar-title">Menu</li>
+
+            <li class="sidebar-item active ">
+                <a th:href="@{/templates/admin/dashboard.html}" class='sidebar-link'>
+                    <i class="bi bi-grid-fill"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <li class="sidebar-item  has-sub">
+                <a href="#" class='sidebar-link'>
+                    <i class="bi bi-stack"></i>
+                    <span>Components</span>
+                </a>
+                <ul class="submenu ">
+                    <li class="submenu-item ">
+                        <a th:href="@{/admin/components/alert}">Alert</a>
+                    </li>
+                    <li class="submenu-item ">
+                        <a th:href="@{/admin/components/badge}">Badge</a>
+                    </li>
+                    <li class="submenu-item ">
+                        <a th:href="@{/admin/components/breadcrumb}">Breadcrumb</a>
+                    </li>
+                    <li class="submenu-item ">
+                        <a th:href="@{/admin/components/button}">Button</a>
+                    </li>
+                    <li class="submenu-item ">
+                        <a th:href="@{/admin/components/card}">Card</a>
+                    </li>
+                    <li class="submenu-item ">
+                        <a th:href="@{/admin/components/carousel}">Carousel</a>
+                    </li>
+                    <li class="submenu-item ">
+                        <a th:href="@{/admin/components/dropdown}">Dropdown</a>
+                    </li>
+                    <li class="submenu-item ">
+                        <a th:href="@{/admin/components/list-group}">List Group</a>
+                    </li>
+                    <li class="submenu-item ">
+                        <a th:href="@{/admin/components/modal}">Modal</a>
+                    </li>
+                    <li class="submenu-item ">
+                        <a th:href="@{/admin/components/navs}">Navs</a>
+                    </li>
+                    <li class="submenu-item ">
+                        <a th:href="@{/admin/components/pagination}">Pagination</a>
+                    </li>
+                    <li class="submenu-item ">
+                        <a th:href="@{/admin/components/progress}">Progress</a>
+                    </li>
+                    <li class="submenu-item ">
+                        <a th:href="@{/admin/components/spinner}">Spinner</a>
+                    </li>
+                    <li class="submenu-item ">
+                        <a th:href="@{/admin/components/tooltip}">Tooltip</a>
+                    </li>
+                </ul>
+            </li>
+
+            <li class="sidebar-title">Pages</li>
+
+            <li class="sidebar-item  ">
+                <a th:href="@{/admin/applications/email}" class='sidebar-link'>
+                    <i class="bi bi-envelope-fill"></i>
+                    <span>Email Application</span>
+                </a>
+            </li>
+
+            <li class="sidebar-item  ">
+                <a th:href="@{/admin/applications/chat}" class='sidebar-link'>
+                    <i class="bi bi-chat-dots-fill"></i>
+                    <span>Chat Application</span>
+                </a>
+            </li>
+
+        </ul>
+    </div>
+    <button class="sidebar-toggler btn x"><i data-feather="x"></i></button>
+</div>

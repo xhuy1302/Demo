@@ -1,0 +1,21 @@
+<div th:fragment="layout (content)">
+    <div id="app">
+
+        <div id="sidebar" class="active"
+             th:replace="admin/fragments/sidebar :: sidebar"></div>
+
+        <div id="main">
+            <header class="mb-3"
+                    th:replace="admin/fragments/header :: header"></header>
+
+            <div th:replace="${content}">
+            </div>
+
+            <footer th:replace="admin/fragments/footer :: footer"></footer>
+        </div>
+    </div>
+    <script th:src="@{/assets/vendors/perfect-scrollbar/perfect-scrollbar.min.js}"></script>
+    <script th:src="@{/assets/js/bootstrap.bundle.min.js}"></script>
+    <script th:src="@{/assets/js/main.js}"></script>
+    <th:block th:replace="${extraJsBody} ?: _"></th:block>
+</div>
